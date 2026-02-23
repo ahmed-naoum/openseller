@@ -1,0 +1,9 @@
+<?php
+namespace App\Models;
+use Illuminate\Database\Eloquent\Model;
+use Illuminate\Database\Eloquent\Concerns\HasUuids;
+
+class Category extends Model {
+    use HasUuids;
+    protected $fillable = ['name_ar', 'name_fr', 'name_en', 'parent_id', 'slug', 'image_url'];
+}

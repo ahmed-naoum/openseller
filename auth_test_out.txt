@@ -1,0 +1,9 @@
+
+   PASS  Tests\Feature\Auth\AuthenticationTest
+  ✓ login screen can be rendered                                         0.32s
+  ✓ users can authenticate using the login screen                        0.06s
+  ✓ users can not authenticate with invalid password                     0.22s
+  ✓ users can logout                                                     0.02s
+
+  Tests:    4 passed (8 assertions)
+  Duration: 0.68s

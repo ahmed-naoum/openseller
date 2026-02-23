@@ -1,0 +1,5 @@
+
+  GET|HEAD   register ........ register › Auth\RegisteredUserController@create
+  POST       register .................... Auth\RegisteredUserController@store
+
+                                                            Showing [2] routes

@@ -1,0 +1,5 @@
+
+> build
+> tsc && vite build && vite build --ssr
+
+sh: 1: tsc: not found

@@ -1,0 +1,13 @@
+  % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0
+HTTP/1.1 500 Internal Server Error
+Host: localhost:8000
+Connection: close
+X-Powered-By: PHP/8.3.6
+Cache-Control: no-cache, private
+date: Sun, 22 Feb 2026 23:20:17 GMT
+Content-Type: text/html; charset=utf-8
+Vary: X-Inertia
+Set-Cookie: XSRF-TOKEN=eyJpdiI6Ikswdzl0ZHBSL05HVFMzeGI0TGhMcHc9PSIsInZhbHVlIjoibTRzbEI5Rzc3S2VYWWZCdzhwTVg5TVJSWk1YVFcxaFhaU0VtNDF1d1pjSmRtbEpjTDdMdGYveDkvdVVCNTl1d0JIdTVhbTU4ZWdhK1puWWJYVVRDT3crZmpGQ0VLNHJYb0x5UWpPai96V3pKb092U2lQUHlvMDJRRDRGbTZTMEQiLCJtYWMiOiI0NTgzYmE1YmIyY2UyODE2NzJkMzQ2ZThhMjlmZGU5YWJhN2Q2YzhhNWU0ZGE0YTIxZjJmMDNkNmJkNTI3NTNmIiwidGFnIjoiIn0%3D; expires=Mon, 23 Feb 2026 01:20:17 GMT; Max-Age=7200; path=/; samesite=lax
+Set-Cookie: laravel-session=eyJpdiI6Ik11NTl1NDZiVExDbWRydjJkUXgxQXc9PSIsInZhbHVlIjoiY1lUWHNiN0drZUJDQnhPOGN0dHhnMDFWalEyL1ZvcUd0OVdLdGczU3lhTWt0MnZhSlprWlNWdWJIK2syejdIcW5jeitUQVdRdFl3bnkzM3NPSzBHdzBycGRjb0IvcHhmUEpNTXVjTTk4R1U1eXBrWncwNkV1bThiOXBXWVJDeEciLCJtYWMiOiJhM2U0MjJlNmNiYmNhM2IyNGZlMmU1ZjU3OTNiNzRiMjI3MTk4ZmU0OGFhNjNlNDU2ZDYwMmIzNjkyOGFkMDQzIiwidGFnIjoiIn0%3D; expires=Mon, 23 Feb 2026 01:20:17 GMT; Max-Age=7200; path=/; httponly; samesite=lax

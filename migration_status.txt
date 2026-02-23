@@ -1,0 +1,9 @@
+
+  Migration name .............................................. Batch / Status
+  0001_01_01_000000_create_users_table ............................... [1] Ran
+  0001_01_01_000001_create_cache_table ............................... [1] Ran
+  0001_01_01_000002_create_jobs_table ................................ [1] Ran
+  2026_02_22_011701_create_permission_tables ......................... [2] Ran
+  2026_02_22_011702_add_two_factor_columns_to_users_table ............ [2] Ran
+  2026_02_22_011702_create_telescope_entries_table ................... [2] Ran
+  2026_02_22_012020_create_openseller_schema ......................... [2] Ran

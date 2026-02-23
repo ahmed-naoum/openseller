@@ -1,0 +1,7 @@
+
+   PASS  Tests\Feature\Auth\RegistrationTest
+  ✓ registration screen can be rendered                                  0.32s
+  ✓ new users can register                                               0.06s
+
+  Tests:    2 passed (6 assertions)
+  Duration: 0.43s

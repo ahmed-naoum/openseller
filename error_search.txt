@@ -1,0 +1,50 @@
+#2 /app/app/Http/Controllers/Auth/RegisteredUserController.php(58): Illuminate\\Database\\Eloquent\\Relations\\HasOneOrMany->create()
+#3 /app/vendor/laravel/framework/src/Illuminate/Routing/ControllerDispatcher.php(46): App\\Http\\Controllers\\Auth\\RegisteredUserController->store()
+--
+#65 /app/vendor/phpunit/phpunit/src/TextUI/TestRunner.php(64): PHPUnit\\Framework\\TestSuite->run()
+#66 /app/vendor/phpunit/phpunit/src/TextUI/Application.php(211): PHPUnit\\TextUI\\TestRunner->run()
+#67 /app/vendor/phpunit/phpunit/phpunit(104): PHPUnit\\TextUI\\Application->run()
+#68 {main}
+"}
+[2026-02-22 23:00:14] local.ERROR: Undefined array key "src" (View: /app/resources/views/app.blade.php) {"exception":"[object] (Illuminate\\View\\ViewException(code: 0): Undefined array key \"src\" (View: /app/resources/views/app.blade.php) at /app/vendor/laravel/framework/src/Illuminate/Foundation/Vite.php:393)
+[stacktrace]
+#0 /app/vendor/livewire/livewire/src/Mechanisms/ExtendBlade/ExtendedCompilerEngine.php(58): Illuminate\\View\\Engines\\CompilerEngine->handleViewException()
+#1 /app/vendor/laravel/framework/src/Illuminate/View/Engines/PhpEngine.php(59): Livewire\\Mechanisms\\ExtendBlade\\ExtendedCompilerEngine->handleViewException()
+#2 /app/vendor/livewire/livewire/src/Mechanisms/ExtendBlade/ExtendedCompilerEngine.php(22): Illuminate\\View\\Engines\\PhpEngine->evaluatePath()
+#3 /app/vendor/laravel/framework/src/Illuminate/View/Engines/CompilerEngine.php(76): Livewire\\Mechanisms\\ExtendBlade\\ExtendedCompilerEngine->evaluatePath()
+--
+#67 /app/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(1220): Illuminate\\Foundation\\Http\\Kernel->handle()
+#68 /app/public/index.php(20): Illuminate\\Foundation\\Application->handleRequest()
+#69 /app/vendor/laravel/framework/src/Illuminate/Foundation/resources/server.php(23): require_once('...')
+#70 {main}
+
+[previous exception] [object] (ErrorException(code: 0): Undefined array key \"src\" at /app/vendor/laravel/framework/src/Illuminate/Foundation/Vite.php:393)
+[stacktrace]
+#0 /app/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(258): Illuminate\\Foundation\\Bootstrap\\HandleExceptions->handleError()
+#1 /app/vendor/laravel/framework/src/Illuminate/Foundation/Vite.php(393): Illuminate\\Foundation\\Bootstrap\\HandleExceptions->Illuminate\\Foundation\\Bootstrap\\{closure}()
+#2 /app/storage/framework/views/31bd1c0675d2c09ac57f108a9b11bc0f.php(16): Illuminate\\Foundation\\Vite->__invoke()
+#3 /app/vendor/laravel/framework/src/Illuminate/Filesystem/Filesystem.php(123): require('...')
+--
+#71 /app/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(1220): Illuminate\\Foundation\\Http\\Kernel->handle()
+#72 /app/public/index.php(20): Illuminate\\Foundation\\Application->handleRequest()
+#73 /app/vendor/laravel/framework/src/Illuminate/Foundation/resources/server.php(23): require_once('...')
+#74 {main}
+"}
+[2026-02-22 23:01:25] local.ERROR: Undefined array key "src" (View: /app/resources/views/app.blade.php) {"exception":"[object] (Illuminate\\View\\ViewException(code: 0): Undefined array key \"src\" (View: /app/resources/views/app.blade.php) at /app/vendor/laravel/framework/src/Illuminate/Foundation/Vite.php:393)
+[stacktrace]
+#0 /app/vendor/livewire/livewire/src/Mechanisms/ExtendBlade/ExtendedCompilerEngine.php(58): Illuminate\\View\\Engines\\CompilerEngine->handleViewException()
+#1 /app/vendor/laravel/framework/src/Illuminate/View/Engines/PhpEngine.php(59): Livewire\\Mechanisms\\ExtendBlade\\ExtendedCompilerEngine->handleViewException()
+#2 /app/vendor/livewire/livewire/src/Mechanisms/ExtendBlade/ExtendedCompilerEngine.php(22): Illuminate\\View\\Engines\\PhpEngine->evaluatePath()
+#3 /app/vendor/laravel/framework/src/Illuminate/View/Engines/CompilerEngine.php(76): Livewire\\Mechanisms\\ExtendBlade\\ExtendedCompilerEngine->evaluatePath()
+--
+#67 /app/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(1220): Illuminate\\Foundation\\Http\\Kernel->handle()
+#68 /app/public/index.php(20): Illuminate\\Foundation\\Application->handleRequest()
+#69 /app/vendor/laravel/framework/src/Illuminate/Foundation/resources/server.php(23): require_once('...')
+#70 {main}
+
+[previous exception] [object] (ErrorException(code: 0): Undefined array key \"src\" at /app/vendor/laravel/framework/src/Illuminate/Foundation/Vite.php:393)
+[stacktrace]
+#0 /app/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(258): Illuminate\\Foundation\\Bootstrap\\HandleExceptions->handleError()
+#1 /app/vendor/laravel/framework/src/Illuminate/Foundation/Vite.php(393): Illuminate\\Foundation\\Bootstrap\\HandleExceptions->Illuminate\\Foundation\\Bootstrap\\{closure}()
+#2 /app/storage/framework/views/31bd1c0675d2c09ac57f108a9b11bc0f.php(16): Illuminate\\Foundation\\Vite->__invoke()
+#3 /app/vendor/laravel/framework/src/Illuminate/Filesystem/Filesystem.php(123): require('...')
